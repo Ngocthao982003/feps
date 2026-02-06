@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+
+id = "facial_performer"
+version = "1.0.0"
+name = "Facial Performer"
+tagline = "Facial animation support tool for 3D character rigging"
+
+maintainer = "Pham Ngoc Thao <student@hau.edu.vn>"
+type = "add-on"
+
+tags = ["3D View", "Animation", "Rigging"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+copyright = [
+  "2026 Pham Ngoc Thao (Academic modification)",
+]
+
+[permissions]
+network = "[Optional] Used for receiving facial motion data from external capturing software."
+files = "[Optional] Import and export animation data."
